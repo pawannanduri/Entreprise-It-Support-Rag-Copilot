@@ -1,0 +1,19 @@
+fastapi==0.116.1 #web framework for building APIs
+uvicorn[standard]==0.35.0 # ASGI server for running FastAPI applications
+jinja2==3.1.6 # templating engine for rendering HTML templates
+python-multipart==0.0.20 # for handling file uploads in FastAPI
+pydantic-settings==2.10.1 # for managing application settings and configurations
+langgraph==1.1.10 # for building language graph applications
+langchain-core==1.6.1 # for building language chain applications
+langchain-community==0.4.2 # for community-contributed components and integrations
+langchain-openai==1.6.0 # for integrating OpenAI models with LangChain
+langchain-tavily==0.2.18 # for integrating Tavily with LangChain
+langchain-pinecone==0.2.13 # for integrating Pinecone with LangChain
+langchain-text-splitters==1.1.2 # for splitting text in LangChain
+
+pinecone==7.3.0 # for integrating Pinecone with LangChain
+openai==3.3.1 # for integrating OpenAI models with LangChain
+
+pypdf==6.16.2 # for working with PDF files
+python-docx==1.2.0 # for working with DOCX files
+python-dotenv==1.1.1 # for managing environment variables
